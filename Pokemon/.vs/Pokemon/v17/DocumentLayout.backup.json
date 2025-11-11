@@ -1,0 +1,272 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|c:\\users\\jack0\\github\\work\\highschool\\pokemon\\pokemon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|c:\\users\\jack0\\github\\work\\highschool\\pokemon\\pokemon\\item\\leveluppotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\item\\leveluppotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|c:\\users\\jack0\\github\\work\\highschool\\pokemon\\pokemon\\item\\healthpotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\item\\healthpotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|c:\\users\\jack0\\github\\work\\highschool\\pokemon\\pokemon\\player\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\player\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\pokemon\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|c:\\users\\jack0\\github\\work\\highschool\\pokemon\\pokemon\\player\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\player\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|c:\\users\\jack0\\github\\work\\highschool\\pokemon\\pokemon\\item\\baseitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\item\\baseitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\pokemon\\creature\\basecreature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\creature\\basecreature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|c:\\users\\jack0\\github\\work\\highschool\\pokemon\\pokemon\\item\\masterbadge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\item\\masterbadge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|c:\\users\\jack0\\github\\work\\highschool\\pokemon\\pokemon\\core\\icreature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\core\\icreature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|c:\\users\\jack0\\github\\work\\highschool\\pokemon\\pokemon\\core\\iusable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\core\\iusable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\pokemon\\creature\\watertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\creature\\watertype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\pokemon\\creature\\grasstype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\creature\\grasstype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\pokemon\\creature\\firetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\creature\\firetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\pokemon\\core\\pokemonfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EE8B85F-900A-4D4E-A04F-FE2918384CB3}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\core\\pokemonfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LevelUpPotion.cs",
+              "DocumentMoniker": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Item\\LevelUpPotion.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Item\\LevelUpPotion.cs",
+              "ToolTip": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Item\\LevelUpPotion.cs",
+              "RelativeToolTip": "Pokemon\\Item\\LevelUpPotion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T02:00:26.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MasterBadge.cs",
+              "DocumentMoniker": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Item\\MasterBadge.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Item\\MasterBadge.cs",
+              "ToolTip": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Item\\MasterBadge.cs",
+              "RelativeToolTip": "Pokemon\\Item\\MasterBadge.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T01:59:55.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaseItem.cs",
+              "DocumentMoniker": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Item\\BaseItem.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Item\\BaseItem.cs",
+              "ToolTip": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Item\\BaseItem.cs",
+              "RelativeToolTip": "Pokemon\\Item\\BaseItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T01:54:20.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Character.cs",
+              "DocumentMoniker": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Player\\Character.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Player\\Character.cs",
+              "ToolTip": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Player\\Character.cs",
+              "RelativeToolTip": "Pokemon\\Player\\Character.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswBEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T01:45:33.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HealthPotion.cs",
+              "DocumentMoniker": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Item\\HealthPotion.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Item\\HealthPotion.cs",
+              "ToolTip": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Item\\HealthPotion.cs",
+              "RelativeToolTip": "Pokemon\\Item\\HealthPotion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T01:43:08.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IUsable.cs",
+              "DocumentMoniker": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Core\\IUsable.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Core\\IUsable.cs",
+              "ToolTip": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Core\\IUsable.cs",
+              "RelativeToolTip": "Pokemon\\Core\\IUsable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T01:42:51.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Player\\Inventory.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Player\\Inventory.cs",
+              "ToolTip": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Player\\Inventory.cs",
+              "RelativeToolTip": "Pokemon\\Player\\Inventory.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAuwJMAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T01:29:26.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GrassType.cs",
+              "DocumentMoniker": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Creature\\GrassType.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Creature\\GrassType.cs",
+              "ToolTip": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Creature\\GrassType.cs",
+              "RelativeToolTip": "Pokemon\\Creature\\GrassType.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T07:22:43.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WaterType.cs",
+              "DocumentMoniker": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Creature\\WaterType.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Creature\\WaterType.cs",
+              "ToolTip": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Creature\\WaterType.cs",
+              "RelativeToolTip": "Pokemon\\Creature\\WaterType.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAywCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T07:21:54.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FireType.cs",
+              "DocumentMoniker": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Creature\\FireType.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Creature\\FireType.cs",
+              "ToolTip": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Creature\\FireType.cs",
+              "RelativeToolTip": "Pokemon\\Creature\\FireType.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAzwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T07:07:38.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BaseCreature.cs",
+              "DocumentMoniker": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Creature\\BaseCreature.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Creature\\BaseCreature.cs",
+              "ToolTip": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Creature\\BaseCreature.cs",
+              "RelativeToolTip": "Pokemon\\Creature\\BaseCreature.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAWwDwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T06:40:26.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Program.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Program.cs",
+              "ToolTip": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Program.cs",
+              "RelativeToolTip": "Pokemon\\Program.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAADwv3MAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T06:36:15.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\App.config",
+              "RelativeDocumentMoniker": "Pokemon\\App.config",
+              "ToolTip": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\App.config",
+              "RelativeToolTip": "Pokemon\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-03T07:34:36.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PokemonFactory.cs",
+              "DocumentMoniker": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Core\\PokemonFactory.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Core\\PokemonFactory.cs",
+              "ToolTip": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Core\\PokemonFactory.cs",
+              "RelativeToolTip": "Pokemon\\Core\\PokemonFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T07:33:16.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ICreature.cs",
+              "DocumentMoniker": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Core\\ICreature.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Core\\ICreature.cs",
+              "ToolTip": "C:\\Users\\jack0\\GitHub\\Work\\HighSchool\\Pokemon\\Pokemon\\Core\\ICreature.cs",
+              "RelativeToolTip": "Pokemon\\Core\\ICreature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T06:39:49.929Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
